@@ -58,6 +58,12 @@ Spellcasters also get to choose a [spell](#spellbook) they can use from the star
 
 Whenever you are satisfied with your character, you may begin your adventure by clicking on "Let's play!". If you were to change your mind during the game, you can start again by clicking on "New Game".
 
+### [Save/Load Game](#toc)
+
+If you want to leave the game and get back to it later, you can click on "Save Game" and copy the game data to a text file or in your notes.
+
+Whenever you want to resume your game, click on "Load Game", paste the saved game data, and click on "Load Game" again.
+
 ### [Map](#toc)
 
 Use the directional arrows on the interface or use [keyboard shortcuts](#keyboard-shortcuts) to move your character on the map.
