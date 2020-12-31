@@ -116,20 +116,3 @@ Moreover, casting a spell requires a great amount of concentration. Sometimes, y
 ### [Event Log](#toc)
 
 At the top of your screen, a log keeps tracks of actions that happened in the game. The feedback is mostly about your surroundings--whether you came across a locked door, bumped into a wall, or if you were not able to pick up the loot you found. The log is also very useful in combat and for spellcasting. It tells you who is attacking you and how your spell turned out.
-
-### [Keyboard Shortcuts](#toc)
-
-If you are playing on desktop, you can use your keyboard instead of clicking on the interface. Here are the available shortcuts:
-
--   up arrow: go north
--   down arrow: go south
--   left arrow: go west
--   right arrow: go east
--   any number between 01 (padding zero is necessary) and 28: cast the [spell](#spellbook) corresponding to the number you typed
--   t: take loot
-
-### [Save/Load Game](#toc)
-
-If you want to leave the game and get back to it later, you can click on "Save Game" and copy the game data to a text file or in your notes.
-
-Whenever you want to resume your game, click on "Load Game", paste the saved game data, and click on "Load Game" again.
